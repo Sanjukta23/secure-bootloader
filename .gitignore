@@ -13,3 +13,8 @@ RemoteSystemsTempFiles/
 
 # SystemView recordings (optional - keep if you want them as evidence)
 *.SVdat
+
+# Signing keys - never commit
+keys/
+*.pem
+*.key
